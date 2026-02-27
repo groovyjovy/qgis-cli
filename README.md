@@ -76,10 +76,10 @@ QGISのGUIをPlaywrightのように操作する。プラグインのAPIを知ら
 ```bash
 # メニュー/ツールバーのアクション一覧
 qgis-ctl widget actions
-qgis-ctl widget actions --filter "Kumoy"
+qgis-ctl widget actions --filter "Buffer"
 
 # メニュー項目をクリック
-qgis-ctl widget click --action "プラグイン(P) > Kumoy > ログアウト"
+qgis-ctl widget click --action "プラグイン(P) > QGIS Auto > QGIS Auto"
 
 # ボタンをクリック
 qgis-ctl widget click --text "OK"
@@ -124,7 +124,7 @@ from qgis.PyQt.QtWidgets import QTreeView, QDockWidget
 dock = iface.mainWindow().findChild(QDockWidget, 'Browser')
 tv = dock.findChild(QTreeView)
 model = tv.model()
-target_idx = model.index(13, 0)  # Kumoy等のインデックス
+target_idx = model.index(17, 0)  # 対象ノードのインデックス
 tv.expand(target_idx)
 "
 
